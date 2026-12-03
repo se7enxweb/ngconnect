@@ -2,7 +2,8 @@
 <software>
     <metadata>
         <name>Netgen Connect</name>
-        <version>1.4</version>
+        <version>1.4.2</version>
+        <status>community</status>
         <copyright>Copyright (C) 2011-2013 Netgen d.o.o.</copyright>
         <license>GNU General Public License v2.0</license>
         <info_url>http://projects.ez.no/ngconnect</info_url>

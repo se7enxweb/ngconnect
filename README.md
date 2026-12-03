@@ -43,3 +43,5 @@ You can find the project page on [projects.ez.no](http://projects.ez.no/ngconnec
 [OAuth PHP library](http://code.google.com/p/oauth/)
 
 [TwitterOAuth PHP library](http://github.com/abraham/twitteroauth)
+
+**Official status:** Official Community Project for Exponential 6. Usable with Exponential 6 after review; not yet in the App Store.

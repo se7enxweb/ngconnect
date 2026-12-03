@@ -1,7 +1,7 @@
 {
     "name": "netgen/ngconnect",
-    "description": "Netgen Connect is a simple eZ Publish extension able to provide user sign in by using social network authentication and authorization.",
-    "type": "ezpublish-legacy-extension",
+    "description": "Netgen Connect is a simple eZ Publish extension able to provide user sign in by using social network authentication and authorization. Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
         {
@@ -12,5 +12,8 @@
     "minimum-stability": "dev",
     "require": {
         "ezsystems/ezpublish-legacy-installer": "*"
+    },
+    "extra": {
+        "exponential": { "status": "community" }
     }
 }
